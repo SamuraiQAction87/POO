@@ -26,7 +26,7 @@ public class Pessoa {
         this.whatsapp = whatsapp;
     }
 
-    // Getters & Setters:
+    /** Getters & Setters. */
     public String getNome() {
         return nome;
     }
