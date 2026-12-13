@@ -21,4 +21,17 @@ public class Funcionario extends Pessoa{
     public  void almocar(String opcao) {
 
     }
+
+    // Setters para alterar valores:
+    public void setCpf(String cpf) {
+        this.cpf = cpf;
+    }
+
+    public void setSalario(double salario) {
+        this.salario = salario;
+    }
+
+    public void setCargo(String cargo) {
+        this.cargo = cargo;
+    }
 }
