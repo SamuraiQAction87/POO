@@ -5,6 +5,14 @@ public class Funcionario extends Pessoa{
     double salario;
     String cargo;
 
+    // Aplicando sobrescrita do metodo da superclasse:
+    @Override
+    public void apresentar() {
+        System.out.println("CPF: " + cpf);
+        System.out.println("Salário: " + salario);
+        System.out.println("Cargo: " + cargo );
+    }
+
     public  void almocar() {
 
     }
