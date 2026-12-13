@@ -13,8 +13,7 @@ public class Pessoa {
         this.idade = 0;
     }
 
-    // Construtor canônico:
-    // Canonical constructor:
+    // Constructor completo:
     public Pessoa(String nome, char sexo, int idade) {
         this.nome = nome;
         this.sexo = sexo;
