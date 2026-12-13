@@ -8,6 +8,7 @@ public class Funcionario extends Pessoa{
     // Aplicando sobrescrita do metodo da superclasse:
     @Override
     public void apresentar() {
+        super.apresentar();
         System.out.println("CPF: " + cpf);
         System.out.println("Salário: " + salario);
         System.out.println("Cargo: " + cargo );
