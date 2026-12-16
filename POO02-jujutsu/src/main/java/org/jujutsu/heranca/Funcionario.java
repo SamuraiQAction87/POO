@@ -14,6 +14,11 @@ public class Funcionario extends Pessoa implements Pagamento{
         System.out.println("Cargo: " + cargo );
     }
 
+    @Override
+    public void falar() {
+        System.out.println("Solicita permissão para folga.");
+    }
+
     public  void almocar() {
 
     }

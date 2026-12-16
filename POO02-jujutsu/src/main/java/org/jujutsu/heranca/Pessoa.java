@@ -52,4 +52,7 @@ public abstract class Pessoa {
         System.out.println("Sexo: " + sexo);
         System.out.println("Idade: " + idade);
     }
+
+    // Metodo abstrato:
+    public abstract void falar();
 }
