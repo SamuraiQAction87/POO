@@ -1,6 +1,6 @@
 package org.jujutsu.heranca;
 
-public class Funcionario extends Pessoa{
+public class Funcionario extends Pessoa implements Pagamento{
     String cpf;
     double salario;
     String cargo;
@@ -33,5 +33,11 @@ public class Funcionario extends Pessoa{
 
     public void setCargo(String cargo) {
         this.cargo = cargo;
+    }
+
+    /** Implementação do metodo abstrato da interface Pagamento. */
+    @Override
+    public void pagar() {
+        System.out.println("Pagamento via pix.");
     }
 }
