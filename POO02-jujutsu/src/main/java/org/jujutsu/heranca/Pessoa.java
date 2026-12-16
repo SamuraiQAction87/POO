@@ -1,6 +1,6 @@
 package org.jujutsu.heranca;
 
-public class Pessoa {
+public abstract class Pessoa {
     private String nome;
     private char sexo;
     private int idade;
